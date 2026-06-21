@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Industrial Engineering Activity Gallery</title>
+<!-- Google Fonts: Be Vietnam Pro -->
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#9d4300",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c5c5d3",
+                    "secondary-fixed": "#ffdbca",
+                    "on-primary-fixed": "#00164e",
+                    "on-secondary-fixed-variant": "#783200",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#b6c4ff",
+                    "surface-dim": "#d8dadc",
+                    "primary-fixed": "#dce1ff",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#4059aa",
+                    "on-secondary-container": "#5c2400",
+                    "outline": "#757682",
+                    "on-primary": "#ffffff",
+                    "on-primary-container": "#90a8ff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#00236f",
+                    "surface-container-highest": "#e0e3e5",
+                    "surface-bright": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "surface": "#f7f9fb",
+                    "on-secondary-fixed": "#341100",
+                    "primary-container": "#1e3a8a",
+                    "on-tertiary-fixed-variant": "#773205",
+                    "on-tertiary-container": "#f39461",
+                    "inverse-surface": "#2d3133",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "secondary-container": "#fd761a",
+                    "tertiary-fixed": "#ffdbcb",
+                    "surface-container-high": "#e6e8ea",
+                    "on-background": "#191c1e",
+                    "on-primary-fixed-variant": "#264191",
+                    "on-tertiary-fixed": "#341100",
+                    "inverse-on-surface": "#eff1f3",
+                    "tertiary": "#4b1c00",
+                    "surface-container": "#eceef0",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "secondary-fixed-dim": "#ffb690",
+                    "on-surface-variant": "#444651",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#191c1e",
+                    "tertiary-container": "#6e2c00",
+                    "surface-variant": "#e0e3e5",
+                    "background": "#f7f9fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Be Vietnam Pro"],
+                    "label-md": ["Be Vietnam Pro"],
+                    "display-lg": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Be Vietnam Pro"],
+                    "headline-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .glass-card-hover:hover {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(25px);
+            transform: scale(1.02);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-[80px] border-b border-white/40 dark:border-outline/20 shadow-[0_30px_60px_-15px_rgba(0,35,111,0.05)]">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="precision_manufacturing">precision_manufacturing</span>
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed">Industrial Engineering</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">Categories</a>
+<a class="text-secondary dark:text-secondary-fixed font-semibold border-b-2 border-secondary font-label-md text-label-md" href="#">Gallery</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#">About</a>
+</nav>
+<button class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label-md text-label-md hover:scale-[1.02] transition-transform duration-300">Login</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[600px] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A futuristic industrial engineering laboratory filled with high-tech robotics, clean white work surfaces, and warm golden lighting filtering through large windows. The scene represents modern manufacturing and academic excellence, using a palette of deep navy blues and vibrant orange accents for a professional, high-end engineering department atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuATUbgJqqV-QsMNqJcMEa2YMea4wgSANSCXSNsdxP6GwiXfcnpmNZUIRBAwB6D6ZnrQyR49TCvjp6ew1fC7SCUf-A825p_Z-PSW9IcpNOkvj17CDVSOMvCKUUd7OuvBT0MfQnbJOsbTaiyez2rKgFUdF8dKbeG5twktZ5-kgdBIGqpgBuZTvLUAOQ_5N50XmwwmTtfnq6QorGRvjbvL4ekfYedTrLmd3bL_3d4hjAdV5Uvk_S5ltjLYUNAYMlIyZX4njmg8NeQHgibm')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/40 to-transparent"></div>
+<div class="relative h-full flex items-center px-margin-desktop max-w-container-max mx-auto">
+<div class="glass-card p-10 md:p-16 rounded-3xl max-w-2xl shadow-2xl animate-fade-in-up">
+<h1 class="text-display-lg font-display-lg text-primary mb-4 leading-tight">ยินดีต้อนรับสู่คลังภาพกิจกรรม</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">รวบรวมทุกความประทับใจและผลงานวิชาการของภาควิชาวิศวกรรมอุตสาหการ ตั้งแต่อดีตจนถึงปัจจุบัน เพื่อส่งต่อแรงบันดาลใจสู่รุ่นต่อไป</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-label-md text-label-md font-bold hover:shadow-lg transition-all flex items-center gap-2">
+                            ดูคลังภาพ
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-white/20 backdrop-blur-md border border-primary text-primary px-8 py-4 rounded-xl font-label-md text-label-md font-bold hover:bg-white/40 transition-all">
+                            เกี่ยวกับภาควิชา
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Statistics Section -->
+<section class="py-16 px-margin-desktop max-w-container-max mx-auto -mt-20 relative z-10">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center shadow-lg border border-white/60">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="event_note">event_note</span>
+<div class="text-headline-md font-headline-md text-primary">128</div>
+<div class="text-label-md font-label-md text-on-surface-variant">กิจกรรมทั้งหมด</div>
+</div>
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center shadow-lg border border-white/60">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="photo_library">photo_library</span>
+<div class="text-headline-md font-headline-md text-primary">5.4k</div>
+<div class="text-label-md font-label-md text-on-surface-variant">รูปภาพสะสม</div>
+</div>
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center shadow-lg border border-white/60">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="category">category</span>
+<div class="text-headline-md font-headline-md text-primary">12</div>
+<div class="text-label-md font-label-md text-on-surface-variant">หมวดหมู่กิจกรรม</div>
+</div>
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center shadow-lg border border-white/60">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="visibility">visibility</span>
+<div class="text-headline-md font-headline-md text-primary">24k</div>
+<div class="text-label-md font-label-md text-on-surface-variant">ผู้เข้าชม</div>
+</div>
+</div>
+</section>
+<!-- Search & Filter -->
+<section class="py-12 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col gap-8">
+<div class="relative max-w-3xl mx-auto w-full">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-14 pr-6 py-5 rounded-2xl bg-white/60 border-outline-variant focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all text-body-md font-body-md outline-none backdrop-blur-sm" placeholder="ค้นหากิจกรรมหรือหัวข้อวิจัย..." type="text"/>
+</div>
+<div class="flex flex-wrap justify-center gap-3">
+<button class="px-6 py-2 rounded-full bg-secondary text-white font-label-md text-label-md shadow-md">All</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-secondary transition-colors">อบรม (Training)</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-secondary transition-colors">สัมมนา (Seminar)</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-secondary transition-colors">วิจัย (Research)</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-secondary transition-colors">กิจกรรมนักศึกษา</button>
+<button class="px-6 py-2 rounded-full bg-white border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-secondary transition-colors">บริการวิชาการ</button>
+</div>
+</div>
+</section>
+<!-- Latest Activities -->
+<section class="py-16 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-2">กิจกรรมล่าสุด</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">อัปเดตความเคลื่อนไหวล่าสุดในภาควิชา</p>
+</div>
+<button class="text-secondary font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                    ดูทั้งหมด <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Activity Card 1 -->
+<div class="glass-card glass-card-hover rounded-3xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A professional logistics management workshop with students and professors collaborating over digital maps and supply chain diagrams. The lighting is bright and industrial, with clean blue and white aesthetic, suggesting an advanced academic setting in a modern university facility." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZ6Kh84lBfpzhUuTJNWpZFZWi16a3924OR621NddXnNIWRqJQOslvI7zJnQwRF9H6n09zPbbCbrwT4qo7E_X7EHNtmvu9tjeuVPiIbNHJQsDVE-BRPNiMzY20HeSIQAxbTyPnBYkFs1IHinj2_6pdy_Dnx_6cxMPklpZ1i8o1KHV8W5ggfEz-xlfDnBb-2_4UztUaOe0O7C4UA1KbpC7umXeNH_DXyGdBTi8WM83e43VcNolUPKLb-794XiBXNx8v48li6lFgt2TuT')"></div>
+<div class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-lg text-label-md font-bold">Workshop</div>
+</div>
+<div class="p-6 flex-grow">
+<div class="text-label-md text-outline mb-2">15 ต.ค. 2567</div>
+<h3 class="text-headline-md text-primary mb-3">นวัตกรรมการจัดการโลจิสติกส์ยุค 5.0</h3>
+<p class="text-body-md text-on-surface-variant mb-6 line-clamp-2">การบรรยายพิเศษเกี่ยวกับการปรับตัวของอุตสาหกรรมไทยภายใต้กระแสเทคโนโลยี AI และ Automation ในระบบคลังสินค้า</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3 overflow-hidden">
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBafZgQt4K_zC_pc5P3tyo6Gur0lWKK3pU4nX5w0l0tdHFB26cyLhGcL24YPfk7nwK2MNydZaIIO5cBIHK4dDd_EhDuRKDtfmBKGHeId5SuWK1RAlAv6Wet2euRL2MI5oMC7C48p0W241m7FNq8iHFSpgirFYD25WqEK1xRphFy8JBwD3AX6wN6K8DkU0OUvqcsSTQqon2Q0aX-KhARdbq7tBGND0HAoqW8n04shR1R6Ywmtlo-hT-qt7IEtAKlBjxTXRK9C2YT3rBH"/>
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXYLu7HW4GgJeFndSdHdWzcaUD8B5UcfHzwRV2kLAyS_oWuUktR2akHLKhPzgw7PQEfrAQ4dgrOyxhf0AllfuwLvPpg4B2u3NR-a22ZHS4mlHD-wbp8RlwELjlefoB7_49l5vENY8kjv-e6GKsyQgS6kAJMODyReUEJ4pk6X-Uqm0QXmJEBv5Z716wd4Isoz3NVRg92pXzYpCGg8eTjLF2u8u9iQyeEpitOJNDTv8FwviC8DcsLzo9UkQISWFTOOUFyM65uhLLdEfA"/>
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAig4cSLBJhT36j9iF-b3Obvxmkfkq2JpSO8XWUb8mehc4S3_yDk5iEUgGfekeypkjudojfoZ9KzdhLdh4s6bEpBzcKlyE4z6Kxmi4aANwHUR8CBU70Zv1N1YXaZFXf-z2hBn0HxAgt5QZCvK5DuwnhN6HxyCPgt7mHqlvVvS9ux9Fi8GGA68xwoTEGt5d3X0oV8ptsfM7g0Acz3pp1ObgqCM1rAooT0WSsta7LcJ4aJSdjodGBI_cp7OBmeSPm4AW9wf1UkkRCdcOf"/>
+<div class="flex items-center justify-center h-10 w-10 rounded-full bg-surface-variant text-on-surface-variant ring-2 ring-white text-xs font-bold">+12</div>
+</div>
+<a class="text-secondary font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                ดูรูปภาพ <span class="material-symbols-outlined text-lg" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Activity Card 2 -->
+<div class="glass-card glass-card-hover rounded-3xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A group of engineering students in safety vests visiting a modern automated manufacturing plant with robotic arms and conveyor belts. The image captures the awe and focus on the students' faces, with a high-contrast industrial lighting style and cool blue tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDvFpy-3r12Y85NVt3PamiKesR4rYghPAaBZmdQVsroJbPsXXSmTN7wYae2PEuvhWQeQa0D816t599EcV4WPQwkqhNWA6vZU-zgL4rqlYZKqzrUL0lX-s-TOfKUXlh9fPSf2SXTrE5rVCC-s5Hsyj5gUXPLLqshzwweewgcbtznfuV3tyKk4ZclqCQFyJJBKfuuf06rI-C4BAu1ZkvF9urxMLks8nxFK21XcZmyQtmaNaa2xzkJ06jssR1CrA9MEx09b0ThmnSrf1aX')"></div>
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-lg text-label-md font-bold">Field Trip</div>
+</div>
+<div class="p-6 flex-grow">
+<div class="text-label-md text-outline mb-2">12 ต.ค. 2567</div>
+<h3 class="text-headline-md text-primary mb-3">ศึกษาดูงานระบบผลิตอัตโนมัติ EEC</h3>
+<p class="text-body-md text-on-surface-variant mb-6 line-clamp-2">เยี่ยมชมกระบวนการผลิตรถยนต์ไฟฟ้าและระบบ Smart Factory ณ เขตพัฒนาพิเศษภาคตะวันออก</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3 overflow-hidden">
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyCURTT3sIK1NsKk9lMfkX8SrB5sNNp3JBLx8NqxbHiS9gzmOO9-lCZ9b5dat9N7ZCgr4nzbZt6vrcIrHNdCSqMc6PXmrOtbDSMcvj8l1eMaGBvODuARnPAoF1ZJPea_TLUDGY2zOCD2r4XLlriAXtL3EcR_HvrkmsXkHciym6jbujMxMrjgeQJWCrFrM8GTgNE5T2h73ppvnaIKG8ytAIpbj0RSikpOZtAIM_28SDRGvikQMVbwgyK2oorLIO_KFluc2mney1_HYU"/>
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi6Gpz030BUuEiPdQO6Hjao4j5ZljI9OKUSxV_rXRs5GoWpR9WFXjnvMJg9EK4oDmbDtL1DLHuNnTOtguwthfPNcH2KKhpaWb7rqgTZY-UKwGFrdCmYTQE4NNisLZd7rs_gmR7YC4s8g8BEgd2GfCKb-W8v7Qx3lL8Dfi1ocCWoEcu8tk5sjxQ1YH2W8jmW0LirodfCdW4kXqtXQ7XiAOw-tSeCw8yzcqYgXPTDF12UnYnuaJjSgu9ooab_N8yOtmFBWqG9ER1__BJ"/>
+<div class="flex items-center justify-center h-10 w-10 rounded-full bg-surface-variant text-on-surface-variant ring-2 ring-white text-xs font-bold">+28</div>
+</div>
+<a class="text-secondary font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                ดูรูปภาพ <span class="material-symbols-outlined text-lg" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Activity Card 3 -->
+<div class="glass-card glass-card-hover rounded-3xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="An academic seminar room with a keynote speaker presenting research on industrial sustainability and green manufacturing. The background shows a clean, modern lecture hall with rows of attentive students, professional stage lighting, and a palette reflecting corporate and educational excellence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC5sii9G5PTeNnATf26fNmeW0qlzx6G8ciXdD7Hh51F2IrXFH9YcC_SEkGMgP_wUC6Y3UgGOt-JxiOBX4c4yNBng9BCNgCH8PhhaYLhn1222MS1oxLjDf8nexlJlE7r-pO0ihylSyl2IJ4I-ROBZTVsFESqKl3-9VOnjwVai6X9DT_JtbGKXYg0UvRJVoCK-NkMRUSe-jrPirf_O1tq9sv8guY6htG80aWC51EFdeOyJfOW6kXFRyZH_UTZRznuXCNlmHOoWYqh2LQc')"></div>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-lg text-label-md font-bold">Research</div>
+</div>
+<div class="p-6 flex-grow">
+<div class="text-label-md text-outline mb-2">08 ต.ค. 2567</div>
+<h3 class="text-headline-md text-primary mb-3">IE Research Showcase 2024</h3>
+<p class="text-body-md text-on-surface-variant mb-6 line-clamp-2">เวทีนำเสนอผลงานวิจัยระดับบัณฑิตศึกษาด้านการพัฒนาความยั่งยืนในห่วงโซ่อุปทานอุตสาหกรรม</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex -space-x-3 overflow-hidden">
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxf8n8gdSe025OrvwN2ZXzNNNfPNukwvw-ghoPHHJcKtGnTi1tZan11UAD9QzLfj6tlQ1sjkH-mPwBjcZL6VzdyGxC95IRyKuD6ECfDHWkWI7S6_U00j8mNtjOpoybq5uB22tVvw3MLCFUbh4oqfsynyXZDN3IJ-m26mLCK8RjEBjdCQskNyOsIsuD7SZhe2JDqXsRYtjIUmrGDjppDGZVoU6WmeaA6BCMVA8ulN_JZ5ubA3xSVePDTQgQk8kl3Se42iuG-6jBDmzi"/>
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2bWpTLT97Iml-aaqu_Haq0xh4DdJgtYIU1r1nRFt1JL5DkAH_kzB2LxjpjjbBLJ-bJ-C6SHkq9XzRkrFvd8IarJ2r0kofCTKtczrwBbVddyQy1aVNh_Lqe9tU2Cn_AdQ7xRJ24Wi75aKOA2eNJ1sAGoEggIEuj0Es3ivI9sDtZQ2q3fgFrFTCp9Mt6FZunGgV7Vu2eF6N5aB-iFQlmKJTdTCG33wZDIihW3MUVsAcosmFf4gVay3KUPqMC3hZHSnAEUzBLjN_ydph"/>
+<img alt="Avatar" class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD15dIMsj3Ov0-pGzIB4PiQ8soJwPd9cU_Y4DY2cXH0A9E4POH1iegOxo793fu06Zbo7WgErOOcudfMR74arD6t9tqbzmxlO_g_OuR7gSUUN2csV5gWLLw3XOQWmXuoLOxUiXnvptFJcYKt1EoGxJWCMSCK7TPuwK7Pfy93m_5wqZtNqRV_Brdp6RJcVzSPWJMajFwqkwN6g2cX2oe2W7OclJHx3OGmzThQ_CzvzOiSUdOzydpnrK8Bbv_lr64smisjq7px75jEL9T4"/>
+<div class="flex items-center justify-center h-10 w-10 rounded-full bg-surface-variant text-on-surface-variant ring-2 ring-white text-xs font-bold">+5</div>
+</div>
+<a class="text-secondary font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                ดูรูปภาพ <span class="material-symbols-outlined text-lg" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 bg-primary text-on-primary rounded-3xl p-12 overflow-hidden relative">
+<div class="relative z-10 grid md:grid-cols-2 gap-8 items-center">
+<div>
+<h2 class="text-display-lg font-display-lg mb-4">ก้าวสู่โลกวิศวกรรมกับเรา</h2>
+<p class="text-body-lg font-body-lg opacity-80 mb-8">สัมผัสประสบการณ์จริงผ่านกิจกรรมและโครงการวิจัยระดับโลกที่เปิดกว้างสำหรับนักศึกษาทุกคน</p>
+<button class="bg-secondary text-white px-10 py-4 rounded-xl font-bold hover:bg-secondary-container transition-all">สมัครเข้าร่วมกิจกรรม</button>
+</div>
+<div class="flex justify-center">
+<span class="material-symbols-outlined text-[120px] opacity-20" data-icon="rocket_launch">rocket_launch</span>
+</div>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-secondary rounded-full blur-[100px] opacity-30"></div>
+<div class="absolute -left-20 -top-20 w-60 h-60 bg-white rounded-full blur-[80px] opacity-10"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-highest w-full py-12 border-t border-outline-variant dark:border-outline">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 lg:col-span-2">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="precision_manufacturing">precision_manufacturing</span>
+<span class="font-headline-md text-headline-md text-primary">Industrial Engineering</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-md mb-8">
+                    มุ่งเน้นความเป็นเลิศทางวิชาการและวิจัยในด้านวิศวกรรมอุตสาหการและการจัดการระบบ เพื่อผลิตวิศวกรที่มีศักยภาพสู่ตลาดสากล
+                </p>
+<div class="flex gap-4">
+<a class="h-10 w-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined" data-icon="facebook">face_nod</span></a>
+<a class="h-10 w-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined" data-icon="language">language</span></a>
+<a class="h-10 w-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined" data-icon="mail">mail</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-6">Quick Links</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact Support</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Department Directory</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">E-Learning Portal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-6">Office Location</h4>
+<div class="flex gap-3 text-on-surface-variant text-body-md">
+<span class="material-symbols-outlined text-secondary shrink-0" data-icon="location_on">location_on</span>
+<p>เลขที่ 1 ซอยฉลองกรุง 1 แขวงลาดกระบัง เขตลาดกระบัง กรุงเทพฯ 10520</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant text-body-md mt-4">
+<span class="material-symbols-outlined text-secondary shrink-0" data-icon="call">call</span>
+<p>02-123-4567</p>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant/30 text-center text-label-md text-on-surface-variant">
+            © 2024 Industrial Engineering Department. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Simple micro-interaction for cards
+        document.querySelectorAll('.glass-card-hover').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-8px) scale(1.02)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Sticky header transparency logic
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-xl');
+                header.classList.remove('shadow-[0_30px_60px_-15px_rgba(0,35,111,0.05)]');
+            } else {
+                header.classList.remove('shadow-xl');
+                header.classList.add('shadow-[0_30px_60px_-15px_rgba(0,35,111,0.05)]');
+            }
+        });
+    </script>
+</body></html>
